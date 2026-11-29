@@ -11,9 +11,10 @@ Analyzed invoice and payment transaction data using SQL Server to identify dupli
 - Identified duplicate transaction records using SQL queries.
 - Detected Vendor IDs associated with multiple vendor names.
 - Checked missing and blank values in important columns.
-- Identified invalid invoice dates using "TRY_CONVERT()".
+- Identified invalid invoice dates and validated using "TRY_CONVERT()".
 - Validated invoice amounts and payment amounts.
 - Detected inconsistent payment statuses (Paid, Pending, Partially Paid, Overdue).
-- Used "GROUP BY", "HAVING", "COUNT()", "COUNT(DISTINCT)", "TRIM()", and "CASE WHEN".
+- Used "GROUP BY", "HAVING", "COUNT()", "COUNT(DISTINCT)" and "CASE WHEN".
 - Cleaned and standardized data using SQL "UPDATE" statements.
 - Performed post-cleaning validation to verify data quality improvements.
+
